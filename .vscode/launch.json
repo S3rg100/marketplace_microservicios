@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "MarketplaceMicroserviciosApplication",
+      "request": "launch",
+      "mainClass": "com.microservicios.marketplacemicroservicios.MarketplaceMicroserviciosApplication",
+      "projectName": ""
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-EurekaServerApplication<Eureka-Server>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.example.Eureka_Server.EurekaServerApplication",
+      "projectName": "Eureka-Server",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-MarketplaceMicroserviciosApplication<marketplace-microservicios>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.microservicios.marketplacemicroservicios.MarketplaceMicroserviciosApplication",
+      "projectName": "marketplace-microservicios",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
